@@ -1,0 +1,29 @@
+<div class="container">
+  <div class="row">
+    <div class="col-12">
+      <h1 class="text-center mt-4">To Do List</h1>
+
+      <!-- FORM – ADD TASK -->
+      <div class="my-4">
+        <input
+          type="text"
+          id="new-task-content"
+          class="form-control d-inline-block w-auto"
+          placeholder="New task..." />
+        <button id="add-task" class="btn btn-primary ml-2">Add Task</button>
+      </div>
+
+      <!-- FILTER BUTTONS (BONUS) -->
+      <div class="btn-group mb-3" role="group" aria-label="Filter tasks">
+        <button type="button" class="btn btn-outline-secondary filter-btn" data-filter="all">All</button>
+        <button type="button" class="btn btn-outline-secondary filter-btn" data-filter="active">Active</button>
+        <button type="button" class="btn btn-outline-secondary filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <!-- TASK LIST -->
+      <div class="row" id="tasks"></div>
+    </div>
+  </div>
+</div>
+
+<%= javascript_pack_tag 'index', 'data-turbolinks-track': 'reload' %>
